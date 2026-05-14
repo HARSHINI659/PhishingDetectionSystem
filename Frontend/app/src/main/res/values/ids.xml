@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <item name="tvExplanation" type="id" />
+    <item name="tvConfidence" type="id" />
+    <item name="txtUrl" type="id" />
+    <item name="txtResult" type="id" />
+    <item name="progressBar" type="id" />
+    <item name="rootLayout" type="id" />
+</resources>
